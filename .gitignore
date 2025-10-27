@@ -1,0 +1,11 @@
+# created by virtualenv automatically
+
+.venv/
+env/
+venv/
+
+#ignore data
+datasets_/
+*.csv
+
+.DS_Store
