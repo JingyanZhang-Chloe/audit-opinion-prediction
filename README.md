@@ -83,4 +83,3 @@ The analysis is formulated as a rare-event prediction problem under high-dimensi
 ## Notes
 
 This repository is intended for academic replication and methodological analysis, with a focus on statistical rigor, interpretability, and robust inference in rare-event financial prediction problems.
-```
