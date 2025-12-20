@@ -6,7 +6,7 @@ if os.path.exists('datasets_/fundamental_data.pkl'):
     fundamental_data = pd.read_pickle('datasets_/fundamental_data.pkl')
 else:
     print("Loading raw CSV and cleaning...")
-    fundamental_data = pd.read_csv('datasets_/control variable.csv', low_memory=False)
+    fundamental_data = pd.read_csv('datasets_/fundamental_data.csv', low_memory=False)
     # data clean comes here
     fundamental_data.to_pickle('datasets_/fundamental_data.pkl')
 
